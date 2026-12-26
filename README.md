@@ -19,7 +19,7 @@ Neighbor turns everyday technology into an early-awareness tool. Using only a st
   - **STT**: OpenAI Whisper
   - **TTS**: ElevenLabs API
   - **Cognitive Model**: Wav2Vec2-XL (DementiaBank Fine-tuned)
-  - **Inference Engine**: Ollama (Luna-4b locally)
+  - **Inference Engine**: Ollama (Luna-4b locally) 
 
 ---
 
@@ -72,6 +72,7 @@ Ensure Ollama is running and pull the required model:
 ```bash
 ollama pull pheem49/Luna:4b
 ```
+
 
 ---
 
